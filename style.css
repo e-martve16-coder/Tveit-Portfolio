@@ -33,7 +33,7 @@ body {
       rgba(10, 10, 12, 0.55),
       rgba(10, 10, 12, 0.75)
     ),
-    url("Tveit-icon.jpeg");
+    url("tveit-icon.jpeg");
   background-size: cover;
   background-position: center;
   background-attachment: fixed;
