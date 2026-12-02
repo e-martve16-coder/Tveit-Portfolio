@@ -38,6 +38,11 @@ body {
   background-position: center;
   background-attachment: fixed;
   background-repeat: no-repeat;
+
+.sidebar img {
+  border-radius: 16px;
+}
+
 }
 
 main {
@@ -57,6 +62,7 @@ main {
   -webkit-backdrop-filter: blur(24px) saturate(180%);
   border: 1px solid rgba(255, 255, 255, 0.14);
   border-radius: 24px;
+  overflow: hidden;
   padding: 32px;
   box-shadow: 0 20px 40px rgba(0, 0, 0, 0.45);
 }
